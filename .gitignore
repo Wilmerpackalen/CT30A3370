@@ -1,0 +1,13 @@
+# kaannetyt ohjelmat
+project1-reverse/reverse
+project2-unix-utilities/my-cat
+project2-unix-utilities/my-grep
+project2-unix-utilities/my-zip
+project2-unix-utilities/my-unzip
+project3-shell/wish
+project5-pzip/pzip
+project5-pzip/punzip
+viikkotehtavat/viikko3/beer
+viikkotehtavat/viikko3/hello
+viikkotehtavat/viikko3/*.o
+*.o
